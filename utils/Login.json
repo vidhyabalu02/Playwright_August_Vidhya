@@ -1,0 +1,24 @@
+[
+
+{
+    "TCID":"TC001",
+    "TCName":"DemoSalesManager" ,
+    "TcPwd":"crmsfa"
+
+
+},
+{
+  "TCID":"TC002",
+    "TCName":"Demo" ,
+    "TcPwd":"crmsfa"
+
+},
+{
+ "TCID":"TC003",
+    "TCName":"DemoSalesManager" ,
+    "TcPwd":"crmsfa"
+}
+
+
+
+]

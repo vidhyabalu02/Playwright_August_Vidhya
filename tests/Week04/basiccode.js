@@ -1,0 +1,10 @@
+var constName = "Vidhya";
+console.log(constName);
+var empName = "Balu";
+var phone;
+phone = 985825;
+var arrlist;
+arrlist = ["vidh", "Sow", "Harini"];
+console.log(empName);
+console.log(phone);
+console.log(arrlist);
