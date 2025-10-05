@@ -1,0 +1,106 @@
+Agenda Day16 :
+----------------
+
+1. Pesistent Context.
+2. Device Emulation.
+3. MCP servers.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Device Emulation :
+-----------------
+Definition : 
+Device emulation is the process of mimicking the behavior and characteristics of a specific device (like a smartphone or tablet) on a different device (like a desktop computer). 
+
+
+-This allows developers to test how their applications or websites will look and function on various devices without needing the actual hardware.
+-Device emulation typically involves simulating screen size, resolution, touch capabilities, and other device-specific features.
+-Common tools for device emulation include browser developer tools (like Chrome DevTools), which offer built-in device emulation features, and specialized software or libraries that can replicate the behavior of different devices.
+-Device emulation is crucial for ensuring that applications are responsive and provide a consistent user experience across different devices and screen sizes.
+-Device emulation is widely used in web development and testing to ensure that websites and applications are optimized for various devices, helping to identify and fix issues related to layout, performance, and functionality.
+-Device emulation is also used in mobile app development to test how apps will behave on different mobile devices without needing physical access to each device.
+-Device emulation is a valuable tool for developers to ensure that their applications are accessible and user-friendly across a wide range of devices and platforms.
+-Playwright provides built-in device descriptors for popular devices, making it easy to emulate them in tests.
+
+
+
+Persistent Context :
+-------------------
+
+Think of it like logging into Gmail on Chrome:
+
+If you open Chrome in a normal way (not Incognito), your login is remembered even after you close and reopen the browser → this is persistent.
+
+
+
+1. What is stored in user-data-dir is data that comes from devtools :
+
+In Chrome DevTools
+
+Open your automated browser window (the one Playwright launched).
+
+Right-click → Inspect (or press F12) to open DevTools.
+
+Go to the Application tab in DevTools (on the top menu bar).
+
+If it’s not visible, click on » to expand hidden tabs.
+
+Inside the Application panel, you’ll find:
+
+Storage → Local Storage
+Expand and pick your site (e.g., https://leafground.com).
+➝ Here you see all key/value pairs stored via localStorage.
+
+Storage → Session Storage
+➝ Temporary storage (per tab). Will disappear when tab is closed.
+
+Storage → Cookies
+Expand and select your site domain.
+➝ Shows all cookies (names, values, expiry, SameSite policy, etc.).
+
+IndexedDB / Web SQL / Cache Storage
+➝ If the site uses advanced storage (like DBs, caches), they’ll appear here.*/
+
+---------------------------------------------
+
+MCP Model COntext Protocol :
+
+Definition :
+
+Model Context Protocol (MCP) is an open standard that defines how AI models (like ChatGPT) can securely and consistently talk to external tools, data sources, or systems.
+
+It acts like a common language between:
+
+the AI model 
+and outside services or tools 🔧 (e.g., databases, APIs, file systems).
+
+-> Why it exists
+
+Without MCP, every tool would need a different integration method.
+With MCP, we have a single, standard way for AI to connect to multiple tools.
+
+ Analogy :
+ -------
+
+Think of MCP like a universal charger:
+
+Instead of needing a different charger for every phone (tool),
+
+You use one standard connector (MCP) that works for all.
+
+Definition in brief :
+---------------------
+
+“Model Context Protocol (MCP) is a standard that lets AI models safely connect and interact with external tools and data sources in a consistent way.”
+
